@@ -4,10 +4,11 @@ Declaration:
 * `public final class RentedChunk extends AbstractChunk implements Comparable<RentedChunk>`
 
 Variables:
-* `owner` - UUID of the owner.
-* `chunkX`, `chunkY` - Location in the world
 * `timeLeft` - Time left in the rent period.
+* See `AbstractChunk`
 
 Methods:
 * `public int getTimeLeft()` - Time left in rent period.
 * `public void adjustTime(int amount)` - Adjust the time left in the rent period.
+* `public int compareTo(RentedChunk chunk)` - Used for comparing rent times.
+* See `AbstractChunk`
