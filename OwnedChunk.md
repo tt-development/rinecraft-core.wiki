@@ -4,7 +4,7 @@ Declaration:
 * `public final class OwnedChunk extends AbstractChunk`
 
 Variables:
-* Inherited from `AbstractChunk`
+* See `AbstractChunk`
 
 Methods:
-* Inherited from `AbstractChunk`
+* See `AbstractChunk`
